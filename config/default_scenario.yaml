@@ -1,0 +1,5 @@
+num_drones: 10
+drone_speed: 15.0
+target_speed: 10.0
+dt: 0.1
+simulation_time: 10
